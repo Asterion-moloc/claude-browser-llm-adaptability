@@ -1,0 +1,14 @@
+{
+  "name": "browser-agent",
+  "version": "0.1.0",
+  "description": "Let any LLM (OpenAI, Claude, Gemini, Ollama, ...) drive a real web browser",
+  "main": "src/agent.js",
+  "bin": { "browser-agent": "cli.js" },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  },
+  "engines": { "node": ">=18" }
+}
